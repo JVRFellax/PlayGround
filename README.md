@@ -1,18 +1,12 @@
-# PlayGround
+# The Infinite Hotel
 
-<!-- omgithub:readme:start -->
-## 🚀 Build, play, and remix with OMGithub
+A browser-based, first-person 3D exploration game. Open `index.html` in a modern browser with an internet connection (Three.js is loaded from jsDelivr), or run `python3 -m http.server 3002` and visit `http://localhost:3002`.
 
-**Created using [OMGithub.com](https://go.ondev.store/).**
+## Play
 
-[![OMGithub](https://img.shields.io/badge/OMGithub-Open%20project-orange?style=for-the-badge)](https://go.ondev.store/JVRFellax/PlayGround)
-[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&style=for-the-badge)](https://github.com/JVRFellax/PlayGround)
+- **WASD** to walk, **mouse** to look, **Shift** to hurry.
+- **E** to interact with nearby objects.
+- **ELEVATOR** to choose any of 1,000 floors; **M** opens your journal.
+- Collect keepsakes, finish side errands, find the secret nook, and meet each floor's special encounter.
 
-- 🎮 [Open the project](https://go.ondev.store/JVRFellax/PlayGround).
-- ✨ [Remix this project](https://go.ondev.store/JVRFellax/PlayGround?remix=1).
-- 💻 [Explore the source](https://github.com/JVRFellax/PlayGround).
-- 🛠️ [Check build runs](https://github.com/JVRFellax/PlayGround/actions).
-- 🐛 [Report an issue](https://github.com/JVRFellax/PlayGround/issues).
-- 👤 [Explore the creator's projects](https://go.ondev.store/JVRFellax).
-- 🌍 [Create with OMGithub](https://go.ondev.store/).
-<!-- omgithub:readme:end -->
+The hotel procedurally builds its floor worlds from seeded themes, palettes, decorations, quests and encounters. Each floor has a primary keepsake, three side errands, a secret, and a special encounter. Floor discoveries and stamps are tracked for the current visit.
